@@ -1,0 +1,272 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 3276 >>
+stream
+0.055 0.12 0.20 rg
+0 0 612 792 re f
+1 1 1 rg
+0.35 0.84 0.75 rg
+BT /F2 10 Tf 54 734 Td (PROJECT GUIDE) Tj ET
+1 1 1 rg
+BT /F2 34 Tf 54 707.5 Td (Cryptographic) Tj ET
+1 1 1 rg
+BT /F2 30 Tf 54 658.2 Td (Demonstration System) Tj ET
+0.78 0.9 0.94 rg
+BT /F1 14 Tf 54 606.7 Td (A command-line Python project for exploring encryption,) Tj ET
+0.78 0.9 0.94 rg
+BT /F1 14 Tf 54 586.4000000000001 Td (hashing, message authentication, and one-time passwords.) Tj ET
+0.35 0.84 0.75 rg
+BT /F2 16 Tf 54 548.1000000000001 Td (What this project does) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 54 522.9000000000001 Td (The program presents a text menu. You choose a cryptographic topic, then select an) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 54 507.67500000000007 Td (operation such as encrypt/decrypt, generate/verify, or generate/check an OTP. It) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 54 492.45000000000005 Td (combines hand-written classical cipher examples with established Python libraries for) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 54 477.225 Td (modern cryptographic operations.) Tj ET
+0.35 0.84 0.75 rg
+BT /F2 16 Tf 54 454.0 Td (Topics included) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 428.8 Td (? Classical ciphers: Caesar, monoalphabetic substitution, Playfair, and Rail Fence) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 413.575 Td (transposition.) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 398.34999999999997 Td (? DES encryption using CBC mode.) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 383.12499999999994 Td (? AES-128 encryption and decryption.) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 367.8999999999999 Td (? RSA encryption using OAEP padding.) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 352.6749999999999 Td (? Hybrid encryption using AES-GCM for data and RSA-OAEP to protect the AES key.) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 337.4499999999999 Td (? SHA-256 hashing and hash comparison.) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 322.22499999999985 Td (? HMAC-SHA256 message authentication.) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 306.99999999999983 Td (? HOTP and TOTP one-time codes using PyOTP.) Tj ET
+0.35 0.84 0.75 rg
+BT /F2 16 Tf 54 283.7749999999998 Td (Requirements) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 54 258.5749999999998 Td (Python 3, plus the packages pycryptodome and pyotp. The imports in the source use Crypto) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 54 243.34999999999982 Td (\(provided by pycryptodome\), pyotp, and Python standard-library modules.) Tj ET
+0.35 0.84 0.75 rg
+BT /F2 16 Tf 54 220.12499999999983 Td (Install and run) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 194.92499999999984 Td (? 1. Save the pasted program as crypto_demo.py.) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 179.69999999999985 Td (? 2. Install dependencies:  python -m pip install pycryptodome pyotp) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 164.47499999999985 Td (? 3. Start the program:  python crypto_demo.py) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 149.24999999999986 Td (? 4. Choose a number from the main menu and follow the prompts. Use 0 to go back or) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 134.02499999999986 Td (exit.) Tj ET
+0.28 0.38 0.48 rg
+BT /F1 8 Tf 54 28 Td (Cryptographic Demonstration System | Project guide) Tj ET
+BT /F1 8 Tf 550 28 Td (1) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 9 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 3 0 R >>
+endobj
+5 0 obj
+<< /Length 4408 >>
+stream
+0.055 0.12 0.20 rg
+0 0 612 792 re f
+1 1 1 rg
+0.35 0.84 0.75 rg
+BT /F2 10 Tf 54 734 Td (HOW TO USE IT) Tj ET
+1 1 1 rg
+BT /F2 26 Tf 54 713.5 Td (Feature walkthrough) Tj ET
+0.35 0.84 0.75 rg
+BT /F2 16 Tf 54 662.8 Td (1?4  Classical ciphers) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 637.5999999999999 Td (Caesar shifts alphabetic characters by a numeric offset. Monoalphabetic substitution maps) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 623.5349999999999 Td (each English letter through a 26-letter permutation. Playfair encrypts letter pairs in a) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 609.4699999999998 Td (5◊5 key square \(I and J share a cell; filler letters may be inserted\). Rail Fence) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 595.4049999999997 Td (rearranges characters across rails. These are useful for learning, but are not secure for) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 581.3399999999997 Td (protecting real data.) Tj ET
+0.35 0.84 0.75 rg
+BT /F2 16 Tf 54 559.2749999999996 Td (5  DES) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 534.0749999999996 Td (Demonstrates block encryption in CBC mode. CBC requires an initialization vector and) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 520.0099999999995 Td (padding. DES has a short key by modern standards and is obsolete; use only for coursework) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 505.94499999999954 Td (or demonstration.) Tj ET
+0.35 0.84 0.75 rg
+BT /F2 16 Tf 54 483.87999999999954 Td (6  AES-128) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 458.67999999999955 Td (Demonstrates symmetric encryption: the same secret key is needed to encrypt and decrypt.) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 444.61499999999955 Td (Protecting and sharing that key is essential. Check the source?s mode and IV/nonce handling) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 430.54999999999956 Td (before relying on any implementation.) Tj ET
+0.35 0.84 0.75 rg
+BT /F2 16 Tf 54 408.48499999999956 Td (7  RSA-OAEP) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 383.28499999999957 Td (Demonstrates public-key encryption with OAEP padding. A public key encrypts and the) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 369.2199999999996 Td (matching private key decrypts. RSA is best suited to short values; it is generally paired) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 355.1549999999996 Td (with symmetric encryption for larger messages.) Tj ET
+0.35 0.84 0.75 rg
+BT /F2 16 Tf 54 333.0899999999996 Td (8  Hybrid encryption) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 307.8899999999996 Td (Uses AES-GCM to encrypt the message and RSA-OAEP to protect the AES key. GCM provides) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 293.8249999999996 Td (confidentiality and an integrity check. This is the standard design pattern represented by) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 279.7599999999996 Td (the project?s hybrid option.) Tj ET
+0.35 0.84 0.75 rg
+BT /F2 16 Tf 54 257.6949999999996 Td (9  SHA-256) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 232.4949999999996 Td (Produces a fixed-size digest for a message. Hashing is one-way and is not encryption. A) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 218.4299999999996 Td (plain hash is not a password-storage scheme; password storage needs a dedicated, salted) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 204.3649999999996 Td (password-hashing function.) Tj ET
+0.35 0.84 0.75 rg
+BT /F2 16 Tf 54 182.2999999999996 Td (10  HMAC-SHA256) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 157.09999999999962 Td (Uses a shared secret key to authenticate a message. Verification succeeds only when the) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 143.03499999999963 Td (message and key produce the expected MAC. The demo keeps its generated key in memory for) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 128.96999999999963 Td (the current run.) Tj ET
+0.35 0.84 0.75 rg
+BT /F2 16 Tf 54 106.90499999999963 Td (11  HOTP / TOTP) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 81.70499999999963 Td (HOTP depends on a counter; TOTP depends on time \(the code reports a 30-second step\). The) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 67.63999999999963 Td (project stores secrets temporarily in memory. Codes and secrets are for demonstration and) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 9.7 Tf 54 53.57499999999963 Td (are lost when the program exits.) Tj ET
+0.28 0.38 0.48 rg
+BT /F1 8 Tf 54 28 Td (Cryptographic Demonstration System | Project guide) Tj ET
+BT /F1 8 Tf 550 28 Td (2) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 9 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 4245 >>
+stream
+0.055 0.12 0.20 rg
+0 0 612 792 re f
+1 1 1 rg
+0.35 0.84 0.75 rg
+BT /F2 10 Tf 54 734 Td (REFERENCE) Tj ET
+1 1 1 rg
+BT /F2 25 Tf 54 713.5 Td (Design notes & limitations) Tj ET
+0.35 0.84 0.75 rg
+BT /F2 16 Tf 54 663.25 Td (Temporary session state) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 54 638.05 Td (The program?s session dictionary stores selected keys, messages, hashes, and OTP secrets) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 54 622.8249999999999 Td (so a later menu action can verify or decrypt them. This state is in memory and) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 54 607.5999999999999 Td (disappears when the process closes. It is not a secure key vault or persistent storage.) Tj ET
+0.35 0.84 0.75 rg
+BT /F2 16 Tf 54 584.3749999999999 Td (Safe use) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 559.1749999999998 Td (? Treat this as an educational demonstration, not production security software.) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 543.9499999999998 Td (? Do not enter sensitive, personal, or real production secrets.) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 528.7249999999998 Td (? Do not use DES or the classical ciphers to protect real information.) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 513.4999999999998 Td (? Keep keys and OTP seeds private; anyone who obtains them may be able to decrypt data) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 498.27499999999975 Td (or generate codes.) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 483.0499999999997 Td (? Use well-reviewed, current cryptographic libraries and protocols for real) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 467.8249999999997 Td (applications. Have security-sensitive designs reviewed.) Tj ET
+0.35 0.84 0.75 rg
+BT /F2 16 Tf 54 444.5999999999997 Td (Concepts in one minute) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 419.3999999999997 Td (? Encryption is reversible with the correct key; hashing is designed to be one-way.) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 404.17499999999967 Td (? A MAC \(such as HMAC\) checks integrity and authenticity between parties sharing a) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 388.94999999999965 Td (secret.) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 373.7249999999996 Td (? Symmetric encryption uses one shared key; public-key encryption uses a public/private) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 358.4999999999996 Td (key pair.) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 343.2749999999996 Td (? Hybrid encryption combines both: public-key cryptography protects a short symmetric) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 328.04999999999956 Td (key, while symmetric cryptography handles the message.) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 312.82499999999953 Td (? An OTP is short-lived or counter-based proof of possession of a shared seed, not a) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 297.5999999999995 Td (replacement for secure account design.) Tj ET
+0.35 0.84 0.75 rg
+BT /F2 16 Tf 54 274.3749999999995 Td (Troubleshooting) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 249.1749999999995 Td (? ModuleNotFoundError: install pycryptodome and pyotp into the same Python environment) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 233.9499999999995 Td (used to run the script.) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 218.7249999999995 Td (? An OTP verification may fail if it expired \(TOTP\), if the HOTP counter has advanced,) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 203.49999999999952 Td (or if the code was typed incorrectly.) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 188.27499999999952 Td (? Decryption needs the matching key and the expected ciphertext/IV data; restart clears) Tj ET
+0.78 0.84 0.89 rg
+BT /F1 10.5 Tf 62 173.04999999999953 Td (the program?s temporary session.) Tj ET
+0.52 0.65 0.75 rg
+BT /F1 9 Tf 54 152.82499999999953 Td (Project source: the Python code supplied in this chat. This guide describes its menu and) Tj ET
+0.52 0.65 0.75 rg
+BT /F1 9 Tf 54 139.77499999999952 Td (documented design; inspect the source for exact key sizes, serialization details, and input) Tj ET
+0.52 0.65 0.75 rg
+BT /F1 9 Tf 54 126.72499999999953 Td (behavior before extending it.) Tj ET
+0.28 0.38 0.48 rg
+BT /F1 8 Tf 54 28 Td (Cryptographic Demonstration System | Project guide) Tj ET
+BT /F1 8 Tf 550 28 Td (3) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 9 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+endobj
+10 0 obj
+<< /Type /Catalog /Pages 9 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000160 00000 n 
+0000003488 00000 n 
+0000003624 00000 n 
+0000008084 00000 n 
+0000008220 00000 n 
+0000012517 00000 n 
+0000012653 00000 n 
+0000012722 00000 n 
+trailer
+<< /Size 11 /Root 10 0 R >>
+startxref
+12772
+%%EOF
